@@ -1,0 +1,14 @@
+{
+  "package_id": "com.example.bulletinboard",
+  "edition": "202601",
+  "name": "bulletin-board",
+  "version": "0.1.0",
+  "min_app_version": "0.1.0",
+  "min_sdk_version": "0.1.0",
+  "tagline": "部屋番号と定型文で投稿できる簡易掲示板",
+  "description": "Even G2から部屋番号と定型メッセージを選んで掲示板に投稿するアプリ。Webダッシュボードでリアルタイム確認できます。",
+  "author": "Custom",
+  "entrypoint": "index.html",
+  "permissions": [],
+  "supported_languages": ["en", "ja"]
+}
